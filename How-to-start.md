@@ -1,0 +1,1 @@
+Put the unzip files (datapacks and resources.zip) into .minecraft/saves/world_name folder, then press F3+T. Each pack uses the same resources.
