@@ -1,2 +1,2 @@
-**Start**·[首页](https://github.com/RF-Tar-Railt/RF-s-furniture/wiki/%E9%A6%96%E9%A1%B5)
+**Start**·[首页](https://github.com/RF-Tar-Railt/RF-s-furniture/wiki/%E9%A6%96%E9%A1%B5)·[合成台](https://github.com/RF-Tar-Railt/RF-s-furniture/wiki/%E5%90%88%E6%88%90%E5%99%A8)
 
