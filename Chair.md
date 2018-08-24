@@ -14,7 +14,10 @@ In Beta6,other 5 different color chairs added.
 They have similar appearances,and also the recipe.
 Craft:
 
-|  学号  |    |  年龄  |  性别  |
-|:--------:|:--------:|:--------:|:-------:|
-|   01   |   牛牛 |  3     |    /  |
+| Wooden_slab |  / |   / |
+|:--------:|:--------:|:--------:|
+|   Stick   | Wooden_slab  |   Wooden_slab   |
+|   Stick   | /  |   Stick   |
 
+wooden slab includes:
+> oak_slab,spruce_slab,birch_slab,jungle_slab, acacia_slab, dark_oak_slab.
