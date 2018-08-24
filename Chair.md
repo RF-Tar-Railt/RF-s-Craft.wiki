@@ -21,3 +21,5 @@ Craft:
 
 wooden slab includes:
 > oak_slab,spruce_slab,birch_slab,jungle_slab, acacia_slab, dark_oak_slab.
+### View
+![](https://s5.postimg.cc/6zp20jj3b/chair.png)
