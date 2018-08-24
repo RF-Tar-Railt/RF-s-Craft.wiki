@@ -9,3 +9,12 @@ The chair brought this datapacks a rotation stencil:
     execute @a[rym=135,ry=224] ~ ~ ~ function foo:foo/bar_south
     execute @a[rym=225,ry=314] ~ ~ ~ function foo:foo/bar_west
 
+## Brothers
+In Beta6,other 5 different color chairs added.
+They have similar appearances,and also the recipe.
+Craft:
+
+|  学号  |    |  年龄  |  性别  |
+|:--------:|:--------:|:--------:|:-------:|
+|   01   |   牛牛 |  3     |    /  |
+
