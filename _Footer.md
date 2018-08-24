@@ -1,1 +1,1 @@
-[Home](https://github.com/RF-Tar-Railt/RF-s-furniture/wiki)
+[Home](https://github.com/RF-Tar-Railt/RF-s-furniture/wiki)•
