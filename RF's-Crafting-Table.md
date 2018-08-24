@@ -6,10 +6,10 @@ Then put upward it,because of resourcepack,it will look like this:
 Stand on and open it.
 Put things like this:
 
-|  Null  |  Null  |  Null  |
+|  /  |  /  |  /  |
 |:--------:|:--------:|:--------:|
 |   1x Iron_ingot   |  4x Redstone |  1x Stick     |
-|   Null   |  Null |  Null   |
+|   /   |  / |  /   |
 ### Result
 If the items was cleaned,that means you successful make a craft table.
 If not,please stand on the dropper.
