@@ -1,7 +1,7 @@
 # About the furniture's variety that you had
 Like this:
 
-![](https://s5.postimg.cc/awy313kqv/Snip20180808_24.png)
+![](https://s5.postimg.cc/ewrwrx3k7/Snip20180825_26.png)
 
 ## Next plan
 All the advancements I make now is based on judging whether the player has obtained furnitures.
