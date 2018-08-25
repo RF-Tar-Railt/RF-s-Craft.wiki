@@ -22,5 +22,35 @@ Craft:
 
 wooden slab includes:
 > oak_slab,spruce_slab,birch_slab,jungle_slab, acacia_slab, dark_oak_slab.
-### View
+# View
 ![](https://s5.postimg.cc/6zp20jj3b/chair.png)
+## Oak chair
+### Appearance
+![](https://s5.postimg.cc/rmrjr5yyf/Snip20180825_11.png)
+### Advancement
+![](https://s5.postimg.cc/u43ayddp3/Snip20180825_18.png)
+## Spruce chair
+### Appearance
+![](https://s5.postimg.cc/p5fsjwuhj/Snip20180825_12.png)
+### Advancement
+![](https://s5.postimg.cc/lyl908kbb/Snip20180825_23.png)
+## Birch chair
+### Appearance
+![](https://s5.postimg.cc/o35m1coiv/Snip20180825_13.png)
+### Advancement
+![](https://s5.postimg.cc/9jygzx0iv/Snip20180825_22.png)
+## Jungle chair
+### Appearance
+![](https://s5.postimg.cc/ypzf6sc3r/Snip20180825_14.png)
+### Advancement
+![](https://s5.postimg.cc/ju0vz5393/Snip20180825_20.png)
+## Acacia chair
+### Appearance
+![](https://s5.postimg.cc/8ufonlppj/Snip20180825_15.png)
+### Advancement
+![](https://s5.postimg.cc/5atqxqhtz/Snip20180825_21.png)
+## Dark oak chair
+### Appearance
+![](https://s5.postimg.cc/mo41cmfpz/Snip20180825_16.png)
+### Advancement
+![](https://s5.postimg.cc/vvw9ta4rr/Snip20180825_19.png)
