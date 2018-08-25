@@ -1,4 +1,4 @@
 **Start** · [Home](https://github.com/RF-Tar-Railt/RF-s-furniture/wiki) · [advancements](https://github.com/RF-Tar-Railt/RF-s-furniture/wiki/Advancements) · [crafting table](https://github.com/RF-Tar-Railt/RF-s-furniture/wiki/RF's-Crafting-Table) · [recipebook](https://github.com/RF-Tar-Railt/RF-s-furniture/wiki/Recipe-Book)
 
-**Furniture**:
+**Furniture:**
 **Chair** · [Chair](https://github.com/RF-Tar-Railt/RF-s-furniture/wiki/Chair) · [Oak Chair](https://github.com/RF-Tar-Railt/RF-s-furniture/wiki/Chair#oak-chair) · [Spruce Chair](https://github.com/RF-Tar-Railt/RF-s-furniture/wiki/Chair#spruce-chair) · [Birch Chair](https://github.com/RF-Tar-Railt/RF-s-furniture/wiki/Chair#birch-chair) · [Jungle Chair](https://github.com/RF-Tar-Railt/RF-s-furniture/wiki/Chair#jungle-chair) · [Acacia Chair](https://github.com/RF-Tar-Railt/RF-s-furniture/wiki/Chair#acacia-chair) · [Dark Oak Chair](https://github.com/RF-Tar-Railt/RF-s-furniture/wiki/Chair#dark-oak-chair)
