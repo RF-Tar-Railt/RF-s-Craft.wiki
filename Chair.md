@@ -11,6 +11,7 @@ The chair brought this datapacks a rotation stencil:
 
 ## Brothers
 In Beta6,other 5 different color chairs added.
+
 They have similar appearances,and also the recipe.
 Craft:
 
