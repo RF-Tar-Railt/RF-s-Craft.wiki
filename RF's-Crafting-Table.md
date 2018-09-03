@@ -5,6 +5,9 @@
 |   Iron_ingot   | Crafting Table |  Stick     |
 |  Redstone   |  / |  Redstone  |
 
+**Or**
+
+![Snip20180901_43.png](https://s5.postimg.cc/z9kla2zrb/Snip20180901_43.png)
 
 ## Result
 It look like this:
